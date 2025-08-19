@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-Berdasarkan analisa komprehensif aplikasi VARANDA POS, ditemukan sistem yang **fungsional namun memiliki technical debt signifikan**. Aplikasi menggunakan modern tech stack (Vue 3 + Electron) tetapi implementasinya memerlukan improvement substansial dalam hal **code quality, user experience, dan maintainability**.
+Berdasarkan analisa frontend aplikasi VARANDA POS, ditemukan sistem yang **fungsional namun memiliki technical debt signifikan**. Aplikasi menggunakan modern tech stack (Vue 3 + Electron) tetapi implementasinya memerlukan improvement substansial dalam hal **code quality, user experience, dan maintainability**.
 
 ### Temuan Utama:
 - **20+ critical issues** terkait accessibility, error handling, dan performance
