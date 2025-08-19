@@ -1,4 +1,4 @@
-# Detail Fitur Frontend
+# Frontend - Detail Fitur
 
 ## Point of Sale (POS) - Fitur Utama 
 
