@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-Hasil analisa komprehensif terhadap backend VARANDA POS menunjukkan sistem dengan **functional requirements** yang solid namun memiliki **critical security vulnerabilities** dan **scalability limitations** yang harus segera ditangani sebelum production deployment.
+Hasil analisa terhadap backend VARANDA POS menunjukkan sistem dengan **functional requirements** yang solid namun memiliki **critical security vulnerabilities** dan **scalability limitations** yang harus segera ditangani sebelum production deployment.
 
 **Key Findings:**
 - 🔴 **12 Critical Security Issues** yang dapat menyebabkan data breach
